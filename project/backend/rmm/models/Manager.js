@@ -26,7 +26,7 @@ const managerSchema = new mongoose.Schema({
   },
   position: {
     type: String,
-    required: true
+    required: false
   },
   bio: {
     type: String,

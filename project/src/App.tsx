@@ -54,6 +54,13 @@ import AccountLayout from './rmm/components/AccountLayout';
 
 
 
+import CommunityFeed from "./community/pages/CommunityFeed";
+import CommunityPostPage from "./community/pages/CommunityPostPage";
+import CreatePostPage from "./community/pages/CreatePostPage";
+
+
+
+
 
 // Tailwind CSS import (No need to change this)
 //import "../tailwind.css";
@@ -164,9 +171,38 @@ const App = ({ initialManager = null }: AppProps) => {
         <Route path="/All-Companies" element={<AllCompanies />} />
         <Route path = "/Toxic-Workplace-Blog" element = {<ToxicWorkplaceBlog/>}/>
         <Route path="/how-it-works/create-manager" element={<ManagerNotListed />} />
+
+
+        {/* Community 
+        <Route
+          path="/community"
+          element={
+            <ProtectedRoute>
+              <CommunityFeed />
+            </ProtectedRoute>
+          }
+        />*/}
               
 
-       
+       {/* Community */}
+        <Route
+          path="/community"
+          element={<CommunityFeed />}
+        />
+
+        <Route
+          path="/community/create"
+          element={
+            <ProtectedRoute>
+              <CreatePostPage />
+            </ProtectedRoute>
+          }
+        />
+
+        <Route
+          path="/community/:postId"
+          element={<CommunityPostPage />}
+        />
 
 
 
