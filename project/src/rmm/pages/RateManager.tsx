@@ -70,6 +70,7 @@ const RateManager = () => {
   >([]);
 
   const debounceTimer = useRef<NodeJS.Timeout | null>(null);
+  //const timeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [draftRestored, setDraftRestored] = useState(false);
   const autoSubmitAttempted = useRef(false);
 
